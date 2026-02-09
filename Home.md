@@ -86,6 +86,8 @@ styles = ['standard', 'default', 'curved', 'helix', '3d', 'weighted', 'colored']
 
 **v0.6.0:** periodic table
 
+**v0.6.3:** KececiBayesianOptimizer, kececi_barbell_layout
+
 ---
 
 ### Installation
@@ -2086,7 +2088,7 @@ pixi workspace channel add https://repo.prefix.dev/bilgi --prepend
 
 pixi add kececilayout
 
-✔ Added kececilayout >=0.2.0,<2
+✔ Added kececilayout >=0.6.3
 
 pixi install
 
@@ -2112,7 +2114,7 @@ pixi run pip show kececilayout
 
 Name: kececilayout
 
-Version: 0.2.0
+Version: 0.6.3
 
 Summary:
 
@@ -2125,4 +2127,3 @@ Author-email: Mehmet Keçeci <...>
 License: GNU AFFERO GENERAL PUBLIC LICENSE
 
 Copyright (c) 2025-2026 Mehmet Keçeci
-
