@@ -2,7 +2,7 @@
 
 ---
 
-# KececiLayout <img src="docs/logo.jpg" alt="KececiLayout" align="right" height="140"/>
+# KececiLayout <img src="https://github.com/WhiteSymmetry/kececilayout/blob/main/docs/logo.jpg" alt="KececiLayout" align="right" height="140"/>
 
 [![PyPI version](https://badge.fury.io/py/kececilayout.svg)](https://badge.fury.io/py/kececilayout)
 [![License: AGPL-3.0 license](https://img.shields.io/badge/License-AGPL-yellow.svg)](https://opensource.org/licenses/AGPL)
@@ -94,6 +94,18 @@ styles = ['standard', 'default', 'curved', 'helix', '3d', 'weighted', 'colored']
 **v0.6.3:** KececiBayesianOptimizer, kececi_barbell_layout
 
 **v0.6.5:** show_menu()
+
+**v0.6.6:** DAG & Transitive redused DAG
+
+---
+
+```python
+import kececilayout as kl
+from kececilayout import show_menu, draw_kececi
+
+# Menüyü başlat
+show_menu()
+```
 
 ---
 
