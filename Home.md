@@ -97,6 +97,8 @@ styles = ['standard', 'default', 'curved', 'helix', '3d', 'weighted', 'colored']
 
 **v0.6.6:** DAG & Transitive redused DAG
 
+**v0.6.7:** Quantum Circuit: Kuantum Devresi
+
 ---
 
 ```python
@@ -2230,13 +2232,4 @@ Author-email: Mehmet Keçeci <...>
 License: GNU AFFERO GENERAL PUBLIC LICENSE
 
 Copyright (c) 2025-2026 Mehmet Keçeci
-
-
-
-
-
-
-
-
-
 
