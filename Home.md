@@ -99,6 +99,8 @@ styles = ['standard', 'default', 'curved', 'helix', '3d', 'weighted', 'colored']
 
 **v0.6.7:** Quantum Circuit: Kuantum Devresi
 
+**v0.6.8:** Min_Max Cut Problem & Quantum Approximate Optimization Algorithm (QAOA)
+
 ---
 
 ```python
@@ -201,6 +203,18 @@ KEÇECİ Layout GÖRSELLEŞTİRME MENÜSÜ
   57. OR3 Gate Circuit – VEYA(3) Kapısı Devresi (DAG)
   58. OR3 Gate Circuit – VEYA(3) Kapısı Devresi, 3D Helix Sanatsal Temsili
   59. Quantum Circuit – Kuantum Devresi
+
+  Min_Max_Cut Problemi
+  --------------------------------------------------------------------
+  60. Min_Max Cut Problemi, Tekrarlı, Simetrik
+  61. Min_Max Cut Problemi, Tekrarsız, Simetrik
+  62. Min_Max Cut Problemi, Tekrarlı, Simetrik
+  63. Min_Max Cut Problemi/Genişletilmiş, Tekrarsız, Simetrik
+  64. Min_Max Cut Problemi/Genişletilmiş, Tekrarlı, Simetrik, Complementleri de göster
+  65. Min_Max Cut Problemi/Genişletilmiş, Tekrarlı, Simetrik, Complementleri de göster
+  66. Quantum Approximate Optimization Algorithm (QAOA), optimisation
+  67. Quantum Approximate Optimization Algorithm (QAOA), visualitasion
+  68. Quantum Approximate Optimization Algorithm (QAOA), benchmark
 
   --------------------------------------------------------------------
    0. Çıkış
@@ -2108,28 +2122,46 @@ doğrusal olarak artar:
 | 100  | 20.3 μs      | 14.15 ms | 698x     |
 | 1,000| 196.4 μs     | 1.94 s   | 9,857x   |
 
-==========================================================================================
+==============================
+
 ✅   50 node | KececiLayout:    11.8±1.7 μs | NetworkX:    4.59±0.49 ms | Hızlanma:    390x
+
 ✅  250 node | KececiLayout:    53.0±4.4 μs | NetworkX:   81.22±1.07 ms | Hızlanma:   1531x
+
 ✅ 1000 node | KececiLayout:   232.1±43.9 μs | NetworkX: 1527.10±15.87 ms | Hızlanma:   6578x
+
 ✅ 5000 node | KececiLayout:  2440.5±11446.5 μs | NetworkX: 35510.39±228.89 ms | Hızlanma:  14550x
-==========================================================================================
+
+==============================
 
 TEST                 |   NODE |      EN YENİ |     ORTALAMA |    FARK (Δ%) |     NETWORKX |   HIZLANMA
-========================================================================================================================
+
+===============================
+
 path10               |     10 |      27.0μs |      27.0μs |    0.0% |       1.1ms |       39x
+
 cycle20              |     20 |      12.8μs |      12.8μs |    0.0% |       1.8ms |      140x
+
 grid5x5              |     25 |      11.4μs |      11.4μs |    0.0% |       2.0ms |      175x
+
 param_variations     |     50 |      18.0μs |      18.0μs |    0.0% |       2.2ms |      122x
+
 grid25x25            |    625 |     129.7μs |     129.7μs |    0.0% |     420.0ms |     3239x
 
 TEST                 |   NODE |       KEÇECİLAYOUT |        NETWORKX |    HIZ FARKI |       KAZANÇ
-=========================================================================================================
+
+==============================
+
 path10               |     10 |        7.6 μs |        150 ms |     19621x |         0.1s
+
 cycle20              |     20 |       12.3 μs |        180 ms |     14678x |         0.2s
+
 grid5x5              |     25 |       12.0 μs |        200 ms |     16649x |         0.2s
+
 param_variations     |     50 |       18.4 μs |        220 ms |     11976x |         0.2s
+
 path100              |    100 |       27.4 μs |        250 ms |      9117x |         0.2s
+
 grid25x25            |    625 |      132.9 μs |        450 ms |      3385x |         0.4s
 
 > 📌 **Bilimsel açıklama:**  
